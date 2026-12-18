@@ -1,0 +1,1136 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<title>V Hostel Guimarães — Quartos partilhados e privativos no coração da cidade</title>
+<meta name="description" content="V Hostel Guimarães: quartos partilhados e privativos, piscina sazonal e pequeno-almoço na Rua da Silveira 10, a 1,2 km do Largo do Toural. Reserve diretamente." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="V Hostel Guimarães" />
+<meta property="og:description" content="Quartos partilhados e privativos no coração de Guimarães. Rua da Silveira 10, 4800-174 Guimarães." />
+<meta property="og:image" content="assets/og-vhostel.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="assets/og-vhostel.jpg" />
+<meta property="og:locale" content="pt_PT" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="favicon.png" type="image/png" sizes="512x512" />
+<link rel="apple-touch-icon" href="favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#f8f6f2; --paper2:#efe9df; --ink:#10233f; --navy:#0a1e3d; --navy2:#071630;
+  --blue:#0b46b8; --blue2:#1a6fe0; --wood:#8a5a33; --wood2:#6f4525; --sand:#e5dac8;
+  --muted:#5b6a7d; --line:rgba(16,35,63,.14); --white:#fff;
+  --serif:"Marcellus",Georgia,serif; --sans:"Archivo",system-ui,-apple-system,sans-serif;
+  --pad:clamp(20px,5vw,72px); --max:1320px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+::selection{background:var(--blue);color:#fff}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--wood)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:.01em}
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:52px;padding:0 1.9rem;border-radius:999px;background:var(--blue);color:#fff;font-weight:600;font-size:.95rem;letter-spacing:.02em;transition:background .25s,transform .25s}
+.btn:hover{background:var(--navy);transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.link-arrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:.92rem;color:var(--blue);min-height:44px}
+.link-arrow svg{width:16px;height:16px;transition:transform .25s}
+.link-arrow:hover svg{transform:translateX(4px)}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .35s,box-shadow .35s,color .35s;color:#fff}
+header .bar{max-width:var(--max);margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;gap:1.6rem}
+header.solid{background:rgba(248,246,242,.88);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:.65rem;flex:none;min-height:44px}
+.brand svg{width:30px;height:30px}
+.brand .word{font-family:var(--serif);font-size:1.28rem;letter-spacing:.22em;line-height:1}
+.brand .word small{display:block;font-family:var(--sans);font-size:.58rem;font-weight:700;letter-spacing:.42em;margin-top:.28rem;opacity:.75}
+nav.main{display:flex;gap:1.9rem;margin-left:auto}
+nav.main a{font-size:.86rem;font-weight:600;letter-spacing:.06em;min-height:44px;display:inline-flex;align-items:center;opacity:.92}
+nav.main a:hover{opacity:1;color:var(--blue2)}
+header.solid nav.main a:hover{color:var(--blue)}
+.head-right{margin-left:auto;display:flex;align-items:center;gap:1rem}
+nav.main + .head-right{margin-left:0}
+.langs{display:flex;align-items:center;gap:.15rem}
+.langs button{min-height:44px;min-width:44px;padding:0 .45rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;opacity:.62;border-radius:8px}
+.langs button:hover{opacity:1}
+.langs button[aria-pressed="true"]{opacity:1;box-shadow:inset 0 0 0 1.5px currentColor}
+.lang-menu{display:none;position:relative}
+.lang-btn{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 .8rem;border-radius:999px;box-shadow:inset 0 0 0 1.5px currentColor;font-weight:700;font-size:.82rem;letter-spacing:.08em}
+.lang-btn svg{width:15px;height:15px}
+.lang-pop{position:absolute;right:0;top:calc(100% + 10px);background:#fff;color:var(--ink);border-radius:16px;box-shadow:0 24px 60px rgba(7,22,48,.28);padding:.5rem;min-width:196px;display:none}
+.lang-pop.open{display:block}
+.lang-pop button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:1rem;min-height:48px;padding:0 .9rem;border-radius:10px;font-size:.95rem;font-weight:500;text-align:left}
+.lang-pop button:hover{background:var(--paper2)}
+.lang-pop button[aria-pressed="true"]{font-weight:700;color:var(--blue)}
+.lang-pop .code{font-size:.72rem;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--navy2);color:#fff}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,22,48,.82) 0%,rgba(7,22,48,.55) 42%,rgba(7,22,48,.08) 72%),linear-gradient(0deg,rgba(7,22,48,.55),transparent 45%)}
+.hero-inner{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:calc(72px + clamp(48px,9vh,110px)) var(--pad) clamp(56px,9vh,104px);min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+.hero .eyebrow{color:var(--sand)}
+.hero h1{font-size:clamp(3.1rem,8.4vw,7.6rem);max-width:11ch;margin:1.3rem 0 1.4rem;text-wrap:balance}
+.hero h1 em{font-style:normal;color:#9dc2ff}
+.hero p{max-width:34rem;font-size:clamp(1.02rem,1.5vw,1.18rem);color:rgba(255,255,255,.86)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.4rem}
+.hero .btn-ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)}
+.hero .btn-ghost:hover{background:#fff;color:var(--navy)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem 2.4rem;margin-top:3.2rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.28);font-size:.86rem;letter-spacing:.04em;color:rgba(255,255,255,.85)}
+.hero-meta b{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;letter-spacing:.04em;color:#fff;margin-bottom:.15rem}
+
+/* ---------- strip ---------- */
+.strip{background:var(--navy);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:0;padding-bottom:0}
+.strip div{padding:1.7rem 1.4rem;border-left:1px solid rgba(255,255,255,.14);font-size:.92rem}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font-family:var(--serif);font-weight:400;font-size:1.22rem;margin-bottom:.3rem;color:#cfe1ff}
+.strip span{color:rgba(255,255,255,.75)}
+
+/* ---------- sections ---------- */
+section.block{padding:clamp(72px,11vw,140px) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(2.6rem,5vw,4.2rem)}
+.sec-head h2{font-size:clamp(2.5rem,5.6vw,4.6rem);margin:1.1rem 0 1.1rem;text-wrap:balance}
+.sec-head p{color:var(--muted);font-size:1.06rem;max-width:38rem}
+.reveal{transition:opacity .8s ease,transform .8s ease}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.about-grid .lead{font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.22}
+.about-grid .lead em{font-style:normal;color:var(--blue)}
+.about-copy p{color:var(--muted);font-size:1.05rem;margin-bottom:1.2rem}
+.about-copy p b{color:var(--ink)}
+.fact-list{list-style:none;border-top:1px solid var(--line)}
+.fact-list li{display:flex;gap:1rem;align-items:baseline;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.fact-list .n{font-family:var(--serif);color:var(--wood);font-size:1.05rem;flex:none;width:2.2rem}
+.fact-list b{display:block;font-size:1rem}
+.fact-list span{color:var(--muted);font-size:.94rem}
+
+/* rooms */
+.rooms{background:var(--white)}
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.room{border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(180deg,#fff, var(--paper));transition:transform .35s,box-shadow .35s}
+.room:hover{transform:translateY(-6px);box-shadow:0 30px 60px rgba(10,30,61,.12)}
+.room-photo{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper2)}
+.room-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.room:hover .room-photo img{transform:scale(1.045)}
+.room-photo .glyph{position:absolute;left:1.1rem;bottom:1rem;font-family:var(--serif);font-size:1.05rem;letter-spacing:.14em;color:#fff;background:rgba(7,22,48,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:.42rem .85rem;border-radius:999px}
+.room-body{padding:1.9rem 2rem 1.8rem;display:flex;flex-direction:column;flex:1}
+.room h3{font-size:1.75rem;margin-bottom:.7rem}
+.room p{color:var(--muted);font-size:.98rem;margin-bottom:1.4rem}
+.room ul{list-style:none;margin-top:auto;border-top:1px solid var(--line);padding-top:1.1rem;display:grid;gap:.55rem;font-size:.92rem}
+.room ul li{display:flex;gap:.6rem;align-items:center}
+.room ul svg{width:15px;height:15px;color:var(--blue);flex:none}
+.room .link-arrow{margin-top:1.2rem}
+.rooms-note{margin-top:1.8rem;color:var(--muted);font-size:.92rem}
+
+/* amenities */
+.amen-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-bottom:1.2rem}
+.amen-photo{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--navy)}
+.amen-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.amen-photo:hover img{transform:scale(1.05)}
+.amen-photo figcaption{position:absolute;inset:auto 0 0 0;padding:3.2rem 1.4rem 1.3rem;color:#fff;background:linear-gradient(0deg,rgba(7,22,48,.88),rgba(7,22,48,.35) 55%,transparent)}
+.amen-photo b{display:block;font-family:var(--serif);font-weight:400;font-size:1.42rem;line-height:1.15;margin-bottom:.3rem}
+.amen-photo span{font-size:.9rem;color:rgba(255,255,255,.85)}
+.amen-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.amen{background:var(--paper);padding:2rem 1.7rem;min-height:176px}
+.amen svg{width:30px;height:30px;color:var(--blue);margin-bottom:1.1rem}
+.amen b{display:block;font-family:var(--serif);font-weight:400;font-size:1.28rem;margin-bottom:.4rem}
+.amen span{color:var(--muted);font-size:.92rem}
+
+/* gallery */
+.gallery{background:var(--navy);color:#fff}
+.gallery .eyebrow{color:var(--sand)}
+.gallery .sec-head p{color:rgba(255,255,255,.78)}
+.gal-stage{position:relative}
+.gal-main{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:21/10;background:var(--navy2)}
+.gal-main img,.gal-inset img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.6,.2,1)}
+.gal-main:hover img,.gal-inset:hover img{transform:scale(1.035)}
+.gal-inset{position:relative;width:min(46%,560px);margin:-9rem 3.5rem 0 auto;border-radius:24px;overflow:hidden;aspect-ratio:16/10.5;box-shadow:0 40px 80px rgba(2,8,20,.5);outline:6px solid var(--navy)}
+.gal-cap{position:absolute;inset:auto 0 0 0;padding:3.4rem 1.8rem 1.5rem;background:linear-gradient(0deg,rgba(7,22,48,.85),rgba(7,22,48,.3) 55%,transparent);color:#fff;display:flex;align-items:baseline;gap:1.1rem}
+.gal-cap .n{font-family:var(--serif);color:var(--sand);font-size:1rem;flex:none}
+.gal-cap b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1}
+.gal-cap span{font-size:.92rem;color:rgba(255,255,255,.85)}
+.gal-inset .gal-cap{padding:2.8rem 1.4rem 1.2rem}
+.gal-inset .gal-cap b{font-size:1.45rem}
+
+/* ---------- arrival scrollytelling: cinematic dive ---------- */
+.arrival{position:relative;height:480vh;background:var(--navy2);--pin-x:46%;--pin-y:46%}
+.arrival-sticky{position:sticky;top:0;height:100svh;overflow:hidden;background:#04101f}
+.arrival-media{position:absolute;inset:0;z-index:0}
+.arrival-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform,opacity}
+#arrivalAerialBlur{opacity:0;filter:blur(11px) saturate(1.3);-webkit-mask-image:radial-gradient(circle at var(--pin-x) var(--pin-y),transparent 16%,#000 58%);mask-image:radial-gradient(circle at var(--pin-x) var(--pin-y),transparent 16%,#000 58%)}
+.arrival-hall-wrap{position:absolute;inset:0;clip-path:circle(0% at 50% 46%);-webkit-clip-path:circle(0% at 50% 46%);will-change:clip-path}
+#arrivalHall{opacity:0;object-position:60% 50%;transform-origin:50% 46%}
+.arrival-ghost{position:absolute;left:50%;top:21%;z-index:1;font-family:var(--serif);font-size:clamp(4rem,13vw,12.5rem);letter-spacing:.1em;line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.55);opacity:0;pointer-events:none;will-change:transform,opacity}
+.arrival-vignette{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.3;background:radial-gradient(ellipse 72% 62% at 50% 46%,transparent 42%,rgba(3,12,28,.55) 78%,rgba(2,8,20,.92) 100%)}
+.arrival-rays{position:absolute;inset:-45%;z-index:2;pointer-events:none;opacity:0;background:repeating-conic-gradient(from 0deg at 50% 50%,transparent 0deg 15deg,rgba(255,238,205,.16) 17deg 18.5deg,transparent 20deg 32deg);-webkit-mask-image:radial-gradient(circle at 50% 50%,transparent 4%,#000 34%,transparent 68%);mask-image:radial-gradient(circle at 50% 50%,transparent 4%,#000 34%,transparent 68%);will-change:transform,opacity}
+.arrival-shade{position:absolute;inset:0;z-index:2;background:linear-gradient(0deg,rgba(7,22,48,.82) 0%,rgba(7,22,48,.28) 42%,transparent 62%),linear-gradient(180deg,rgba(7,22,48,.5),transparent 30%);pointer-events:none}
+.arrival-flash{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 46%,#fffdf6 0%,#fff3d9 20%,rgba(255,232,190,.66) 38%,rgba(255,224,170,0) 66%);will-change:transform,opacity}
+.arrival-reticle{position:absolute;left:0;top:0;z-index:3;width:88px;height:88px;margin:-44px 0 0 -44px;border:1.5px solid rgba(255,255,255,.85);border-radius:50%;pointer-events:none;opacity:0;will-change:transform,opacity;box-shadow:0 0 0 1px rgba(7,22,48,.25),inset 0 0 24px rgba(255,255,255,.18)}
+.arrival-reticle::before,.arrival-reticle::after{content:"";position:absolute;background:rgba(255,255,255,.85)}
+.arrival-reticle::before{left:50%;top:-14px;width:1.5px;height:calc(100% + 28px);transform:translateX(-50%);background:linear-gradient(180deg,#fff 0 18px,transparent 18px calc(100% - 18px),#fff calc(100% - 18px))}
+.arrival-reticle::after{top:50%;left:-14px;height:1.5px;width:calc(100% + 28px);transform:translateY(-50%);background:linear-gradient(90deg,#fff 0 18px,transparent 18px calc(100% - 18px),#fff calc(100% - 18px))}
+.arrival-reticle i{position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:50%;background:#ff3b30;transform:translate(-50%,-50%);box-shadow:0 0 12px rgba(255,59,48,.9)}
+.letterbox{position:absolute;left:0;right:0;height:0;background:#020a18;z-index:4;pointer-events:none}
+.letterbox.top{top:0}.letterbox.bottom{bottom:0}
+.arrival-coords{position:absolute;top:92px;right:var(--pad);color:rgba(255,255,255,.85);font-size:.78rem;font-weight:600;letter-spacing:.22em;text-align:right;z-index:5;text-shadow:0 1px 14px rgba(3,12,28,.65);will-change:transform}
+.arrival-coords b{display:block;font-family:var(--serif);font-weight:400;font-size:1.05rem;letter-spacing:.14em;color:#fff;margin-bottom:.2rem}
+.arrival-coords .alt{display:block;margin-top:.45rem;color:#ffd9a0;font-variant-numeric:tabular-nums}
+.band{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(70px,11vh,116px);z-index:5;color:#fff;max-width:60rem;opacity:0;pointer-events:none;transform-origin:0 100%;will-change:opacity,transform,filter;text-shadow:0 2px 34px rgba(3,12,28,.55)}
+.band .eyebrow{color:var(--sand)}
+.band h2{font-size:clamp(3rem,7.6vw,6.9rem);margin:.9rem 0 .8rem;text-wrap:balance}
+.band p{font-size:clamp(1rem,1.6vw,1.2rem);color:rgba(255,255,255,.9);max-width:36rem}
+.band .btn{margin-top:1.8rem}
+.band.active{pointer-events:auto}
+.arrival-progress{position:absolute;left:var(--pad);right:var(--pad);bottom:34px;height:2px;background:rgba(255,255,255,.28);z-index:6;border-radius:2px}
+.arrival-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue2),#ffd9a0);border-radius:2px}
+.arrival-hint{position:absolute;bottom:46px;right:var(--pad);z-index:6;color:rgba(255,255,255,.85);font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase}
+header.on-film{background:linear-gradient(180deg,rgba(3,12,28,.8),rgba(3,12,28,.18) 78%,rgba(3,12,28,0));color:#fff;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+
+/* location */
+.loc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.dist-list{list-style:none}
+.dist-list li{display:flex;align-items:baseline;gap:1rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+.dist-list li:first-child{border-top:1px solid var(--line)}
+.dist-list .place{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.dist-list .dots{flex:1;border-bottom:2px dotted rgba(16,35,63,.3);transform:translateY(-4px)}
+.dist-list .km{font-weight:700;color:var(--blue);white-space:nowrap}
+.practical{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:clamp(3rem,6vw,4.5rem)}
+.practical div{border-top:2px solid var(--wood);padding-top:1.2rem}
+.practical b{display:block;font-family:var(--serif);font-weight:400;font-size:1.5rem;margin-bottom:.35rem}
+.practical span{color:var(--muted);font-size:.94rem}
+
+/* booking */
+.book{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.book::before{content:"V";position:absolute;right:-.12em;top:-.32em;font-family:var(--serif);font-size:clamp(22rem,44vw,40rem);line-height:1;color:rgba(255,255,255,.05);pointer-events:none}
+.book .eyebrow{color:var(--sand)}
+.book h2{font-size:clamp(2.7rem,6.4vw,5.4rem);margin:1.1rem 0 1.1rem;max-width:14ch;text-wrap:balance}
+.book .sub{color:rgba(255,255,255,.82);max-width:36rem;font-size:1.06rem}
+.book-grid{display:grid;grid-template-columns:1.1fr .9fr;min-width:0;gap:clamp(2.5rem,6vw,6rem);margin-top:clamp(2.6rem,5vw,4rem);position:relative;z-index:2}
+.book-form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:2rem}
+.book-form .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.book-grid>*{min-width:0}.contact-list li{min-width:0}
+.field{margin-bottom:1rem;min-width:0}
+.field label{display:block;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:.5rem}
+.field input,.field select{width:100%;min-width:0;min-height:52px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(7,22,48,.55);color:#fff;padding:0 .95rem;font:inherit;font-size:1rem;color-scheme:dark}
+.field select option{color:var(--ink)}
+.book-form .btn{width:100%;justify-content:center;margin-top:.4rem}
+.book-form .fine{margin-top:1rem;font-size:.85rem;color:rgba(255,255,255,.68);text-align:center}
+.contact-list{list-style:none}
+.contact-list li{padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.contact-list li:first-child{padding-top:0}
+.contact-list .k{font-size:.72rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--sand);margin-bottom:.4rem}
+.contact-list .v{font-family:var(--serif);font-size:clamp(1.3rem,2.6vw,1.8rem);line-height:1.25;overflow-wrap:anywhere}
+.contact-list a.v:hover{color:#9dc2ff}
+
+/* footer */
+footer{background:var(--navy2);color:rgba(255,255,255,.78);padding:3.4rem 0 calc(3rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot{display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-start;justify-content:space-between}
+.foot .brand{color:#fff}
+.foot p{font-size:.9rem;max-width:26rem}
+.foot .langs button{color:#fff}
+.foot-base{margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:.8rem 2.4rem;font-size:.84rem}
+
+@media (max-width:1020px){
+  nav.main{display:none}
+  .room-grid{grid-template-columns:1fr}
+  .room-photo{aspect-ratio:16/9}
+  .amen-photos{grid-template-columns:repeat(2,1fr)}
+  .amen-photo{aspect-ratio:4/3.4}
+  .amen-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-main{aspect-ratio:16/10}
+  .gal-inset{width:min(62%,520px);margin:-6rem 1.6rem 0 auto}
+  .about-grid,.loc-grid,.book-grid{grid-template-columns:1fr}
+  .strip .wrap{grid-template-columns:repeat(2,1fr)}
+  .strip div{padding:1.4rem 1.1rem;border-top:1px solid rgba(255,255,255,.14)}
+  .strip div:nth-child(-n+2){border-top:0}
+  .strip div:nth-child(odd){border-left:0;padding-left:0}
+}
+@media (max-width:640px){
+  header .bar{height:64px;gap:.8rem}
+  .brand .word{font-size:1.05rem}
+  .brand .word small{font-size:.52rem}
+  .brand svg{width:25px;height:25px}
+  .langs{display:none}
+  .lang-menu{display:block}
+  .hero-inner{min-height:auto;padding-top:calc(48svh + 2.2rem);padding-bottom:3.4rem}
+  .hero-media{height:48svh;bottom:auto}
+  .hero-media img{object-position:56% 46%}
+  .hero-media::after{background:linear-gradient(0deg,var(--navy2) 0%,rgba(7,22,48,.18) 34%,rgba(7,22,48,.28) 100%)}
+  .hero h1{font-size:clamp(2.7rem,13vw,3.6rem)}
+  .hero-actions .btn{flex:1;justify-content:center;padding:0 1rem}
+  .hero-meta{gap:1.1rem 1.8rem;margin-top:2.4rem}
+  .amen-photos{gap:.8rem}
+  .amen-photo{aspect-ratio:3/3.9;border-radius:18px}
+  .amen-photo figcaption{padding:2.6rem 1rem 1rem}
+  .amen-photo b{font-size:1.14rem}
+  .amen-photo span{font-size:.8rem}
+  .amen-grid{grid-template-columns:1fr 1fr}
+  .amen{padding:1.5rem 1.2rem;min-height:150px}
+  .amen b{font-size:1.12rem}
+  .gal-main{aspect-ratio:4/3.1;border-radius:20px}
+  .gal-inset{width:88%;margin:-3.2rem .4rem 0 auto;aspect-ratio:16/11;border-radius:18px;outline-width:4px}
+  .gal-cap{padding:2.8rem 1.2rem 1.1rem;gap:.8rem}
+  .gal-inset .gal-cap{padding:2.4rem 1.1rem 1rem}
+  .gal-inset .gal-cap b{font-size:1.25rem}
+  .practical{grid-template-columns:1fr;gap:1.6rem}
+  .book-form{padding:1.5rem 1.25rem}
+  .book-form .row{grid-template-columns:1fr 1fr;gap:.8rem}
+  .arrival{height:440vh}
+  .arrival-coords{top:78px;font-size:.68rem;letter-spacing:.16em}
+  .arrival-coords b{font-size:.92rem}
+  .arrival-ghost{top:19%;font-size:10.2vw;letter-spacing:.04em;-webkit-text-stroke-width:1px}
+  .arrival-reticle{width:66px;height:66px;margin:-33px 0 0 -33px}
+  .band{bottom:88px}
+  .band h2{font-size:clamp(2.55rem,12vw,3.6rem)}
+  .band p{font-size:1rem;max-width:21rem}
+  .room-body{padding:1.6rem 1.5rem 1.5rem}
+  .room-photo{aspect-ratio:16/10.5}
+  .strip b{font-size:1.08rem}
+  .strip div{font-size:.86rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .arrival{height:auto}
+  .arrival-sticky{position:relative;height:auto;overflow:visible}
+  .arrival-media{position:relative}
+  .arrival-media img{position:relative;height:62svh}
+  .arrival-hall-wrap{position:relative;clip-path:none;-webkit-clip-path:none}
+  #arrivalHall{opacity:1}
+  #arrivalAerialBlur,.arrival-ghost,.arrival-vignette,.arrival-rays,.arrival-flash,.arrival-reticle,.letterbox,.arrival-shade,.arrival-progress,.arrival-hint{display:none}
+  .band{position:relative;left:auto;right:auto;bottom:auto;opacity:1;pointer-events:auto;padding:2.4rem var(--pad);background:var(--navy2)}
+  .arrival-coords{position:relative;top:auto;right:auto;padding:1.4rem var(--pad) 0;text-align:left;background:var(--navy2)}
+}
+</style>
+</head>
+<body>
+<header id="header">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="V Hostel Guimarães">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="vg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0b2f7a"/><stop offset="1" stop-color="#2f7df6"/></linearGradient></defs><path d="M6 13 24.5 53h8L58 7c-9.8 1.6-17.8 9.6-23.2 20.7l-5.6 12.1L15.6 16Z" fill="url(#vg)"/></svg>
+      <span class="word">V HOSTEL<small>GUIMARÃES</small></span>
+    </a>
+    <nav class="main" aria-label="Principal">
+      <a href="#quartos" data-i18n="navRooms">Quartos</a>
+      <a href="#comodidades" data-i18n="navAmen">Comodidades</a>
+      <a href="#galeria" data-i18n="navGallery">Galeria</a>
+      <a href="#localizacao" data-i18n="navLoc">Localização</a>
+      <a href="#contactos" data-i18n="navContact">Contactos</a>
+    </nav>
+    <div class="head-right">
+      <div class="langs" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <div class="lang-menu">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+          <span id="langCurrent">PT</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="lang-pop" id="langPop" role="menu">
+          <button type="button" data-lang="pt" aria-pressed="true">Português <span class="code">PT</span></button>
+          <button type="button" data-lang="en" aria-pressed="false">English <span class="code">EN</span></button>
+          <button type="button" data-lang="fr" aria-pressed="false">Français <span class="code">FR</span></button>
+          <button type="button" data-lang="de" aria-pressed="false">Deutsch <span class="code">DE</span></button>
+          <button type="button" data-lang="es" aria-pressed="false">Español <span class="code">ES</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-media"><img src="assets/hall.jpg" alt="Hall de entrada do V Hostel Guimarães, com balcão de receção branco e portas em madeira" fetchpriority="high" /></div>
+    <div class="hero-inner">
+      <p class="eyebrow" data-i18n="heroEyebrow">V Hostel · Guimarães, Portugal</p>
+      <h1 data-i18n-html="heroTitle">A sua casa na <em>cidade berço</em>.</h1>
+      <p data-i18n="heroSub">Quartos partilhados e privativos, piscina e pequeno-almoço a poucos minutos do centro histórico de Guimarães — para mochileiros, casais e famílias.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#contactos"><span data-i18n="ctaBook">Reservar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+        <a class="btn btn-ghost" href="#quartos" data-i18n="heroSecondary">Ver quartos</a>
+      </div>
+      <div class="hero-meta">
+        <div><b data-km="0.6">0,6 km</b><span data-i18n="metaStadium">Estádio D. Afonso Henriques</span></div>
+        <div><b data-i18n="metaTouralKm">1,2 km</b><span data-i18n="metaToural">Largo do Toural · centro histórico</span></div>
+        <div><b>Rua da Silveira 10</b><span>4800-174 Guimarães</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <div><b data-i18n="strip1t">Partilhado ou privativo</b><span data-i18n="strip1s">Quartos para todos os ritmos de viagem</span></div>
+      <div><b data-i18n="strip2t">Piscina exterior</b><span data-i18n="strip2s">Aberta na época, de junho a outubro</span></div>
+      <div><b data-i18n="strip3t">Pequeno-almoço</b><span data-i18n="strip3s">Buffet diário, das 8h30 às 11h00</span></div>
+      <div><b>Wi-Fi</b><span data-i18n="strip4s">Internet gratuita em toda a casa</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="block">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">A casa</p>
+        <p class="lead" style="margin-top:1.2rem" data-i18n-html="aboutLead">Um hostel com alma de casa: <em>confortável, descontraído</em> e feito para trocar histórias.</p>
+      </div>
+      <div class="about-copy reveal">
+        <p data-i18n-html="aboutP1">Na <b>Rua da Silveira, nº 10</b>, o V Hostel recebe viajantes de vários países que vêm conhecer a cidade histórica ou simplesmente pernoitar na região do Minho.</p>
+        <p data-i18n="aboutP2">Entre quartos partilhados e privativos, há espaço para quem viaja sozinho com a mochila às costas, para casais em escapadinha e para famílias inteiras — com a piscina, o bar e as áreas comuns a juntar toda a gente ao fim do dia.</p>
+        <ul class="fact-list" style="margin-top:2rem">
+          <li><span class="n">01</span><div><b data-i18n="fact1t">Ambiente familiar</b><span data-i18n="fact1s">Receção acolhedora e apoio durante a estadia</span></div></li>
+          <li><span class="n">02</span><div><b data-i18n="fact2t">Intercâmbio cultural</b><span data-i18n="fact2s">Viajantes de diferentes países sob o mesmo teto</span></div></li>
+          <li><span class="n">03</span><div><b data-i18n="fact3t">Guimarães à porta</b><span data-i18n="fact3s">Centro histórico, estádio e comércio a minutos</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="block rooms" id="quartos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="roomsEyebrow">Quartos</p>
+        <h2 data-i18n="roomsTitle">Durma como viaja.</h2>
+        <p data-i18n="roomsSub">Do convívio do quarto partilhado ao descanso do privativo, todas as opções incluem ar condicionado, Wi-Fi gratuito e limpeza diária.</p>
+      </div>
+      <div class="room-grid">
+        <article class="room reveal">
+          <figure class="room-photo"><img src="assets/quarto-partilhado.jpg" alt="Quarto partilhado do V Hostel, com beliches em madeira e cortinas azuis" loading="lazy" style="object-position:50% 50%" /><span class="glyph" aria-hidden="true">V·1</span></figure>
+          <div class="room-body">
+          <h3 data-i18n="room1t">Quarto partilhado</h3>
+          <p data-i18n="room1s">Para mochileiros e viajantes a solo que querem conhecer gente nova sem abdicar do conforto.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featSharedBath">Casa de banho partilhada</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featAC">Ar condicionado e aquecimento</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featWifi">Wi-Fi gratuito</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featNoSmoke">Quartos para não fumadores</span></li>
+          </ul>
+          <a class="link-arrow" href="#contactos" data-room="shared"><span data-i18n="roomsAsk">Consultar disponibilidade</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+        </article>
+        <article class="room reveal">
+          <figure class="room-photo"><img src="assets/quarto-duplo.jpg" alt="Quarto duplo privativo do V Hostel, com cama de casal em madeira e roupa azul" loading="lazy" style="object-position:50% 55%" /><span class="glyph" aria-hidden="true">V·2</span></figure>
+          <div class="room-body">
+          <h3 data-i18n="room2t">Quarto duplo privativo</h3>
+          <p data-i18n="room2s">Privacidade para casais e para quem prefere fechar a porta e descansar a sós, com tudo o resto da casa ao dispor.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featPrivate">Quarto privativo</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featAC">Ar condicionado e aquecimento</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featClean">Limpeza diária</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featBreakfast">Pequeno-almoço buffet</span></li>
+          </ul>
+          <a class="link-arrow" href="#contactos" data-room="double"><span data-i18n="roomsAsk">Consultar disponibilidade</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+        </article>
+        <article class="room reveal">
+          <figure class="room-photo"><img src="assets/quarto-familiar.jpg" alt="Quarto familiar do V Hostel, com cama de casal e beliche" loading="lazy" style="object-position:50% 62%" /><span class="glyph" aria-hidden="true">V·3</span></figure>
+          <div class="room-body">
+          <h3 data-i18n="room3t">Quarto familiar</h3>
+          <p data-i18n="room3s">Espaço para a família toda explorar Guimarães junta — e voltar para um mergulho na piscina.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featFamily">Ideal para famílias</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featAC">Ar condicionado e aquecimento</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featPool">Acesso à piscina sazonal</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m4 12.5 5 5L20 6.5"/></svg><span data-i18n="featLuggage">Armazenamento de bagagem</span></li>
+          </ul>
+          <a class="link-arrow" href="#contactos" data-room="family"><span data-i18n="roomsAsk">Consultar disponibilidade</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+        </article>
+      </div>
+      <p class="rooms-note" data-i18n="roomsNote">Preços e disponibilidade sob consulta direta — sem intermediários. Diga-nos as datas e tratamos do resto.</p>
+    </div>
+  </section>
+
+  <!-- AMENITIES -->
+  <section class="block" id="comodidades">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="amenEyebrow">Comodidades</p>
+        <h2 data-i18n="amenTitle">Tudo o que a estadia pede.</h2>
+      </div>
+      <div class="amen-photos reveal">
+        <figure class="amen-photo"><img src="assets/piscina.jpg" alt="Piscina exterior do V Hostel, com espreguiçadeiras azuis" loading="lazy" style="object-position:42% 50%" /><figcaption><b data-i18n="amen1t">Piscina exterior</b><span data-i18n="amen1s">Sazonal, de junho a outubro</span></figcaption></figure>
+        <figure class="amen-photo"><img src="assets/pequeno-almoco.jpg" alt="Pequeno-almoço buffet do V Hostel, com croissants dourados" loading="lazy" style="object-position:55% 50%" /><figcaption><b data-i18n="amen2t">Pequeno-almoço</b><span data-i18n="amen2s">Buffet diário, 8h30–11h00</span></figcaption></figure>
+        <figure class="amen-photo"><img src="assets/sala-convivio.jpg" alt="Sala de convívio do V Hostel, com parede verde e letreiro #Welcome" loading="lazy" style="object-position:50% 42%" /><figcaption><b data-i18n="amenSalaT">Sala de convívio</b><span data-i18n="amenSalaS">O canto #Welcome para conversar e descansar</span></figcaption></figure>
+        <figure class="amen-photo"><img src="assets/cozinha.jpg" alt="Cozinha partilhada do V Hostel, com bancada e janelas amplas" loading="lazy" style="object-position:50% 45%" /><figcaption><b data-i18n="amenCozT">Cozinha partilhada</b><span data-i18n="amenCozS">Para preparar as suas refeições</span></figcaption></figure>
+      </div>
+      <div class="amen-grid reveal">
+        <div class="amen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10.5 10.5 0 0 1 13 0M8.6 16a6 6 0 0 1 6.8 0"/><circle cx="12" cy="19.4" r="1.3" fill="currentColor" stroke="none"/></svg><b>Wi-Fi</b><span data-i18n="amen3s">Gratuito em toda a casa</span></div>
+        <div class="amen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M5 6l14 12M19 6 5 18M12 3l-2 2.5M12 3l2 2.5M12 21l-2-2.5M12 21l2-2.5"/></svg><b data-i18n="amen4t">Ar condicionado</b><span data-i18n="amen4s">E aquecimento, todo o ano</span></div>
+        <div class="amen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 21h14M7 21V10l5-6 5 6v11M10 21v-5h4v5"/></svg><b data-i18n="amen5t">Receção</b><span data-i18n="amen5s">Acolhimento e dicas da cidade</span></div>
+        <div class="amen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="8" width="14" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M5 13h14"/></svg><b data-i18n="amen6t">Bagagem</b><span data-i18n="amen6s">Armazenamento para hóspedes</span></div>
+        <div class="amen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h14l-6.5 8v6M8.5 21h7M12 18v3M7.5 7.5h9"/></svg><b>Bar</b><span data-i18n="amen7s">Para terminar o dia sem sair</span></div>
+        <div class="amen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 5.6 8.5A2 2 0 0 1 7.6 7h8.8a2 2 0 0 1 2 1.5L20 16M4 16h16M4 16v3.5M20 16v3.5M7 13.5h.01M17 13.5h.01"/></svg><b data-i18n="amen8t">Estacionamento</b><span data-i18n="amen8s">Para quem chega de carro</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="block gallery" id="galeria">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="galEyebrow">Galeria</p>
+        <h2 data-i18n="galTitle">Por fora, por dentro.</h2>
+        <p data-i18n="galSub">A fachada na Rua da Silveira e a porta que recebe quem chega a Guimarães.</p>
+      </div>
+      <div class="gal-stage reveal">
+        <figure class="gal-main">
+          <img src="assets/exterior.jpg" alt="Fachada do V Hostel Guimarães vista da rua, sob céu azul" loading="lazy" style="object-position:50% 46%" />
+          <figcaption class="gal-cap"><span class="n">01</span><div><b data-i18n="gal1t">A fachada</b><span data-i18n="gal1s">Rua da Silveira, 10 — a casa vista da rua</span></div></figcaption>
+        </figure>
+        <figure class="gal-inset">
+          <img src="assets/entrada.jpg" alt="Entrada do V Hostel, com degraus de granito, porta de madeira e letreiro V Hostel" loading="lazy" style="object-position:50% 50%" />
+          <figcaption class="gal-cap"><span class="n">02</span><div><b data-i18n="gal2t">A entrada</b><span data-i18n="gal2s">Os degraus de granito e a porta de madeira</span></div></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARRIVAL SCROLLYTELLING -->
+  <section class="arrival" id="arrival" aria-label="Da vista aérea ao hall de entrada">
+    <div class="arrival-sticky">
+      <div class="arrival-media">
+        <img id="arrivalAerial" src="assets/vista-aerea.jpg" alt="Vista aérea de Guimarães com o pin do V Hostel" loading="lazy" />
+        <img id="arrivalAerialBlur" src="assets/vista-aerea.jpg" alt="" aria-hidden="true" loading="lazy" />
+        <div class="arrival-hall-wrap" id="arrivalHallWrap">
+          <img id="arrivalHall" src="assets/hall.jpg" alt="Hall de entrada do V Hostel Guimarães" loading="lazy" />
+        </div>
+      </div>
+      <div class="arrival-ghost" id="arrivalGhost" aria-hidden="true">GUIMARÃES</div>
+      <div class="arrival-vignette" id="arrivalVignette"></div>
+      <div class="arrival-rays" id="arrivalRays"></div>
+      <div class="arrival-shade"></div>
+      <div class="arrival-flash" id="arrivalFlash"></div>
+      <div class="arrival-reticle" id="arrivalReticle" aria-hidden="true"><i></i></div>
+      <div class="letterbox top" id="letterboxTop"></div>
+      <div class="letterbox bottom" id="letterboxBottom"></div>
+      <div class="arrival-coords" id="arrivalCoords"><b>41.4472° N · 8.3056° W</b><span data-i18n="coordsLabel">Guimarães, Minho</span><span class="alt" id="arrivalAlt">ALT 520 M</span></div>
+      <div class="band" data-band="0">
+        <p class="eyebrow" data-i18n="band1e">A chegada</p>
+        <h2 data-i18n="band1t">Guimarães, vista de cima.</h2>
+        <p data-i18n="band1s">A cidade berço de Portugal, entre o verde do Minho e séculos de história.</p>
+      </div>
+      <div class="band" data-band="1">
+        <p class="eyebrow">Rua da Silveira, 10</p>
+        <h2 data-i18n="band2t">A minutos do centro histórico.</h2>
+        <p data-i18n="band2s">O Largo do Toural fica a 1,2 km e o Estádio D. Afonso Henriques a apenas 0,6 km.</p>
+      </div>
+      <div class="band" data-band="2">
+        <p class="eyebrow" data-i18n="band3e">É aqui</p>
+        <h2 data-i18n="band3t">Desça até à nossa porta.</h2>
+        <p data-i18n="band3s">Uma casa com piscina e jardim, escondida entre as árvores da Rua da Silveira.</p>
+      </div>
+      <div class="band" data-band="3">
+        <p class="eyebrow" data-i18n="band4e">Bem-vindo</p>
+        <h2 data-i18n="band4t">Chegou ao V Hostel.</h2>
+        <p data-i18n="band4s">A receção está à sua espera. O resto da viagem começa aqui.</p>
+        <a class="btn" href="#contactos"><span data-i18n="ctaBook">Reservar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="arrival-hint" id="arrivalHint" data-i18n="scrollHint">Continue a descer</div>
+      <div class="arrival-progress"><i id="arrivalBar"></i></div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="block" id="localizacao">
+    <div class="wrap">
+      <div class="loc-grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="locEyebrow">Localização</p>
+          <h2 style="font-size:clamp(2.5rem,5.6vw,4.4rem);margin:1.1rem 0" data-i18n="locTitle">Perto de tudo o que importa.</h2>
+          <p style="color:var(--muted);font-size:1.06rem;max-width:34rem" data-i18n="locSub">Rua da Silveira 10, 4800-174 Guimarães. Do castelo ao estádio, a cidade faz-se a pé a partir da nossa porta.</p>
+          <a class="link-arrow" style="margin-top:1.4rem" href="https://www.google.com/maps/search/?api=1&amp;query=VHostel+Guimar%C3%A3es+Rua+da+Silveira+10" target="_blank" rel="noopener"><span data-i18n="locDirections">Como chegar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <ul class="dist-list reveal">
+          <li><span class="place" data-i18n="dist1">Estádio D. Afonso Henriques</span><span class="dots"></span><span class="km" data-km="0.6">0,6 km</span></li>
+          <li><span class="place">Guimarães Shopping</span><span class="dots"></span><span class="km" data-km="0.8">0,8 km</span></li>
+          <li><span class="place" data-i18n="dist3">Igreja de Nossa Senhora da Oliveira</span><span class="dots"></span><span class="km" data-km="1.2">1,2 km</span></li>
+          <li><span class="place">Largo do Toural</span><span class="dots"></span><span class="km" data-km="1.2">1,2 km</span></li>
+          <li><span class="place" data-i18n="dist5">Igreja da Consolação e Santos Passos</span><span class="dots"></span><span class="km" data-km="1.3">1,3 km</span></li>
+        </ul>
+      </div>
+      <div class="practical reveal">
+        <div><b>14h00 – 20h00</b><span data-i18n="prac1">Check-in</span></div>
+        <div><b>8h30 – 11h00</b><span data-i18n="prac2">Pequeno-almoço buffet</span></div>
+        <div><b data-i18n="prac3t">Junho – outubro</b><span data-i18n="prac3">Época da piscina exterior</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING / CONTACT -->
+  <section class="block book" id="contactos">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-i18n="bookEyebrow">Reservas diretas</p>
+      <h2 class="reveal" data-i18n="bookTitle">Reserve a sua estadia em Guimarães.</h2>
+      <p class="sub reveal" data-i18n="bookSub">Escolha as datas e envie o pedido por WhatsApp — respondemos com disponibilidade e preço, sem intermediários.</p>
+      <div class="book-grid">
+        <form class="book-form reveal" id="bookForm">
+          <div class="row">
+            <div class="field"><label for="checkin" data-i18n="formIn">Check-in</label><input type="date" id="checkin" required /></div>
+            <div class="field"><label for="checkout" data-i18n="formOut">Check-out</label><input type="date" id="checkout" required /></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="guests" data-i18n="formGuests">Hóspedes</label>
+              <select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+            <div class="field"><label for="roomType" data-i18n="formRoom">Tipo de quarto</label>
+              <select id="roomType">
+                <option value="any" data-i18n="optAny">Sem preferência</option>
+                <option value="shared" data-i18n="room1t">Quarto partilhado</option>
+                <option value="double" data-i18n="room2t">Quarto duplo privativo</option>
+                <option value="family" data-i18n="room3t">Quarto familiar</option>
+              </select></div>
+          </div>
+          <button class="btn" type="submit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 12a9 9 0 1 1-4.4-7.6L21 3l-1.2 4.2c.8 1.4 1.2 3 1.2 4.8Z"/><path d="M8.5 10.5c.5 2.5 2.5 4.5 5 5l1.7-1.7 2.8 1.4c-.3 1.6-1.6 2.8-3.2 2.8C9.6 18 6 14.4 6 9.2c0-1.6 1.2-2.9 2.8-3.2L10.2 8.8Z" fill="currentColor" stroke="none"/></svg>
+            <span data-i18n="formBtn">Pedir disponibilidade no WhatsApp</span>
+          </button>
+          <p class="fine" data-i18n="formFine">Sem compromisso — só confirmamos depois da sua resposta.</p>
+        </form>
+        <ul class="contact-list reveal">
+          <li><p class="k" data-i18n="contactPhone">Telefone / WhatsApp</p><a class="v" href="tel:+351932250076">+351 932 250 076</a></li>
+          <li><p class="k">Email</p><a class="v" href="mailto:vhostelguimaraes@gmail.com">vhostelguimaraes@gmail.com</a></li>
+          <li><p class="k">Instagram</p><a class="v" href="https://www.instagram.com/vhostel.pt/" target="_blank" rel="noopener">@vhostel.pt</a></li>
+          <li><p class="k" data-i18n="contactAddr">Morada</p><p class="v">Rua da Silveira 10<br />4800-174 Guimarães</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="V Hostel Guimarães">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 13 24.5 53h8L58 7c-9.8 1.6-17.8 9.6-23.2 20.7l-5.6 12.1L15.6 16Z" fill="#2f7df6"/></svg>
+          <span class="word">V HOSTEL<small>GUIMARÃES</small></span>
+        </a>
+        <p style="margin-top:1.2rem" data-i18n="footTag">Quartos partilhados e privativos, piscina e pequeno-almoço no coração de Guimarães.</p>
+      </div>
+      <div class="langs" role="group" aria-label="Idioma / Language" style="display:flex">
+        <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year"></span> V Hostel Guimarães</span>
+      <span>Rua da Silveira 10 · 4800-174 Guimarães</span>
+      <span>RNAL 49844/AL</span>
+      <a href="https://www.instagram.com/vhostel.pt/" target="_blank" rel="noopener" style="min-height:32px;display:inline-flex;align-items:center">@vhostel.pt</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+"use strict";
+var I18N = {
+pt:{htmlLang:"pt-PT",locale:"pt-PT",
+ title:"V Hostel Guimarães — Quartos partilhados e privativos no coração da cidade",
+ desc:"V Hostel Guimarães: quartos partilhados e privativos, piscina sazonal e pequeno-almoço na Rua da Silveira 10, a 1,2 km do Largo do Toural. Reserve diretamente.",
+ navRooms:"Quartos",navAmen:"Comodidades",navGallery:"Galeria",navLoc:"Localização",navContact:"Contactos",ctaBook:"Reservar",
+ heroEyebrow:"V Hostel · Guimarães, Portugal",heroTitle:"A sua casa na <em>cidade berço</em>.",
+ heroSub:"Quartos partilhados e privativos, piscina e pequeno-almoço a poucos minutos do centro histórico de Guimarães — para mochileiros, casais e famílias.",
+ heroSecondary:"Ver quartos",metaStadium:"Estádio D. Afonso Henriques",metaTouralKm:"1,2 km",metaToural:"Largo do Toural · centro histórico",
+ strip1t:"Partilhado ou privativo",strip1s:"Quartos para todos os ritmos de viagem",strip2t:"Piscina exterior",strip2s:"Aberta na época, de junho a outubro",
+ strip3t:"Pequeno-almoço",strip3s:"Buffet diário, das 8h30 às 11h00",strip4s:"Internet gratuita em toda a casa",
+ aboutEyebrow:"A casa",aboutLead:"Um hostel com alma de casa: <em>confortável, descontraído</em> e feito para trocar histórias.",
+ aboutP1:"Na <b>Rua da Silveira, nº 10</b>, o V Hostel recebe viajantes de vários países que vêm conhecer a cidade histórica ou simplesmente pernoitar na região do Minho.",
+ aboutP2:"Entre quartos partilhados e privativos, há espaço para quem viaja sozinho com a mochila às costas, para casais em escapadinha e para famílias inteiras — com a piscina, o bar e as áreas comuns a juntar toda a gente ao fim do dia.",
+ fact1t:"Ambiente familiar",fact1s:"Receção acolhedora e apoio durante a estadia",fact2t:"Intercâmbio cultural",fact2s:"Viajantes de diferentes países sob o mesmo teto",
+ fact3t:"Guimarães à porta",fact3s:"Centro histórico, estádio e comércio a minutos",
+ roomsEyebrow:"Quartos",roomsTitle:"Durma como viaja.",roomsSub:"Do convívio do quarto partilhado ao descanso do privativo, todas as opções incluem ar condicionado, Wi-Fi gratuito e limpeza diária.",
+ room1t:"Quarto partilhado",room1s:"Para mochileiros e viajantes a solo que querem conhecer gente nova sem abdicar do conforto.",
+ room2t:"Quarto duplo privativo",room2s:"Privacidade para casais e para quem prefere fechar a porta e descansar a sós, com tudo o resto da casa ao dispor.",
+ room3t:"Quarto familiar",room3s:"Espaço para a família toda explorar Guimarães junta — e voltar para um mergulho na piscina.",
+ featSharedBath:"Casa de banho partilhada",featAC:"Ar condicionado e aquecimento",featWifi:"Wi-Fi gratuito",featNoSmoke:"Quartos para não fumadores",
+ featPrivate:"Quarto privativo",featClean:"Limpeza diária",featBreakfast:"Pequeno-almoço buffet",featFamily:"Ideal para famílias",
+ featPool:"Acesso à piscina sazonal",featLuggage:"Armazenamento de bagagem",roomsAsk:"Consultar disponibilidade",
+ roomsNote:"Preços e disponibilidade sob consulta direta — sem intermediários. Diga-nos as datas e tratamos do resto.",
+ amenEyebrow:"Comodidades",amenTitle:"Tudo o que a estadia pede.",
+ amen1t:"Piscina exterior",amen1s:"Sazonal, de junho a outubro",amen2t:"Pequeno-almoço",amen2s:"Buffet diário, 8h30–11h00",amen3s:"Gratuito em toda a casa",
+ amen4t:"Ar condicionado",amen4s:"E aquecimento, todo o ano",amen5t:"Receção",amen5s:"Acolhimento e dicas da cidade",
+ amen6t:"Bagagem",amen6s:"Armazenamento para hóspedes",amen7s:"Para terminar o dia sem sair",amen8t:"Estacionamento",amen8s:"Para quem chega de carro",
+ galEyebrow:"Galeria",galTitle:"Por fora, por dentro.",galSub:"A fachada na Rua da Silveira e a porta que recebe quem chega a Guimarães.",gal1t:"A fachada",gal1s:"Rua da Silveira, 10 — a casa vista da rua",gal2t:"A entrada",gal2s:"Os degraus de granito e a porta de madeira",amenSalaT:"Sala de convívio",amenSalaS:"O canto #Welcome para conversar e descansar",amenCozT:"Cozinha partilhada",amenCozS:"Para preparar as suas refeições",coordsLabel:"Guimarães, Minho",band1e:"A chegada",band1t:"Guimarães, vista de cima.",band1s:"A cidade berço de Portugal, entre o verde do Minho e séculos de história.",
+ band2t:"A minutos do centro histórico.",band2s:"O Largo do Toural fica a 1,2 km e o Estádio D. Afonso Henriques a apenas 0,6 km.",
+ band3e:"É aqui",band3t:"Desça até à nossa porta.",band3s:"Uma casa com piscina e jardim, escondida entre as árvores da Rua da Silveira.",
+ band4e:"Bem-vindo",band4t:"Chegou ao V Hostel.",band4s:"A receção está à sua espera. O resto da viagem começa aqui.",scrollHint:"Continue a descer",
+ locEyebrow:"Localização",locTitle:"Perto de tudo o que importa.",locSub:"Rua da Silveira 10, 4800-174 Guimarães. Do castelo ao estádio, a cidade faz-se a pé a partir da nossa porta.",
+ locDirections:"Como chegar",dist1:"Estádio D. Afonso Henriques",dist3:"Igreja de Nossa Senhora da Oliveira",dist5:"Igreja da Consolação e Santos Passos",
+ prac1:"Check-in",prac2:"Pequeno-almoço buffet",prac3t:"Junho – outubro",prac3:"Época da piscina exterior",
+ bookEyebrow:"Reservas diretas",bookTitle:"Reserve a sua estadia em Guimarães.",
+ bookSub:"Escolha as datas e envie o pedido por WhatsApp — respondemos com disponibilidade e preço, sem intermediários.",
+ formIn:"Check-in",formOut:"Check-out",formGuests:"Hóspedes",formRoom:"Tipo de quarto",optAny:"Sem preferência",
+ formBtn:"Pedir disponibilidade no WhatsApp",formFine:"Sem compromisso — só confirmamos depois da sua resposta.",
+ contactPhone:"Telefone / WhatsApp",contactAddr:"Morada",footTag:"Quartos partilhados e privativos, piscina e pequeno-almoço no coração de Guimarães.",
+ waMsg:function(d){return "Olá, V Hostel! Gostaria de pedir disponibilidade:\n• Check-in: "+d.in+"\n• Check-out: "+d.out+"\n• Hóspedes: "+d.guests+"\n• Quarto: "+d.room+"\nObrigado!";}
+},
+en:{htmlLang:"en",locale:"en-GB",
+ title:"V Hostel Guimarães — Shared and private rooms in the heart of the city",
+ desc:"V Hostel Guimarães: shared and private rooms, seasonal pool and breakfast at Rua da Silveira 10, 1.2 km from Largo do Toural. Book direct.",
+ navRooms:"Rooms",navAmen:"Amenities",navGallery:"Gallery",navLoc:"Location",navContact:"Contact",ctaBook:"Book now",
+ heroEyebrow:"V Hostel · Guimarães, Portugal",heroTitle:"Your home in <em>Portugal's birthplace</em>.",
+ heroSub:"Shared and private rooms, a pool and breakfast a few minutes from Guimarães' historic centre — for backpackers, couples and families.",
+ heroSecondary:"See the rooms",metaStadium:"D. Afonso Henriques Stadium",metaTouralKm:"1.2 km",metaToural:"Largo do Toural · historic centre",
+ strip1t:"Shared or private",strip1s:"Rooms for every way of travelling",strip2t:"Outdoor pool",strip2s:"Open in season, June to October",
+ strip3t:"Breakfast",strip3s:"Daily buffet, 8:30 to 11:00",strip4s:"Free internet throughout the house",
+ aboutEyebrow:"The house",aboutLead:"A hostel with the soul of a home: <em>comfortable, laid-back</em> and made for swapping stories.",
+ aboutP1:"At <b>Rua da Silveira 10</b>, V Hostel welcomes travellers from many countries who come to discover the historic city or simply spend the night in the Minho region.",
+ aboutP2:"Between shared and private rooms, there is space for solo backpackers, couples on a getaway and whole families — with the pool, the bar and the common areas bringing everyone together at the end of the day.",
+ fact1t:"Family atmosphere",fact1s:"A warm welcome and support throughout your stay",fact2t:"Cultural exchange",fact2s:"Travellers from different countries under one roof",
+ fact3t:"Guimarães at your door",fact3s:"Historic centre, stadium and shops minutes away",
+ roomsEyebrow:"Rooms",roomsTitle:"Sleep the way you travel.",roomsSub:"From the buzz of a shared room to the quiet of a private one, every option includes air conditioning, free Wi-Fi and daily housekeeping.",
+ room1t:"Shared room",room1s:"For backpackers and solo travellers who want to meet new people without giving up comfort.",
+ room2t:"Private double room",room2s:"Privacy for couples and for anyone who prefers to close the door and rest, with the whole house at your disposal.",
+ room3t:"Family room",room3s:"Room for the whole family to explore Guimarães together — and come back for a dip in the pool.",
+ featSharedBath:"Shared bathroom",featAC:"Air conditioning and heating",featWifi:"Free Wi-Fi",featNoSmoke:"Non-smoking rooms",
+ featPrivate:"Private room",featClean:"Daily housekeeping",featBreakfast:"Buffet breakfast",featFamily:"Ideal for families",
+ featPool:"Access to the seasonal pool",featLuggage:"Luggage storage",roomsAsk:"Check availability",
+ roomsNote:"Prices and availability on direct request — no middlemen. Tell us your dates and we will take care of the rest.",
+ amenEyebrow:"Amenities",amenTitle:"Everything your stay needs.",
+ amen1t:"Outdoor pool",amen1s:"Seasonal, June to October",amen2t:"Breakfast",amen2s:"Daily buffet, 8:30–11:00",amen3s:"Free throughout the house",
+ amen4t:"Air conditioning",amen4s:"And heating, all year round",amen5t:"Reception",amen5s:"A warm welcome and local tips",
+ amen6t:"Luggage",amen6s:"Storage for guests",amen7s:"To end the day without going out",amen8t:"Parking",amen8s:"For guests arriving by car",
+ galEyebrow:"Gallery",galTitle:"Outside, inside.",galSub:"The façade on Rua da Silveira and the door that welcomes arrivals to Guimarães.",gal1t:"The façade",gal1s:"Rua da Silveira 10 — the house from the street",gal2t:"The entrance",gal2s:"Granite steps and the wooden door",amenSalaT:"Common room",amenSalaS:"The #Welcome corner to chat and unwind",amenCozT:"Shared kitchen",amenCozS:"For preparing your own meals",coordsLabel:"Guimarães, Minho",band1e:"The arrival",band1t:"Guimarães from above.",band1s:"The birthplace of Portugal, between the green of Minho and centuries of history.",
+ band2t:"Minutes from the historic centre.",band2s:"Largo do Toural is 1.2 km away and the D. Afonso Henriques Stadium just 0.6 km.",
+ band3e:"This is it",band3t:"Come down to our door.",band3s:"A house with a pool and garden, tucked among the trees of Rua da Silveira.",
+ band4e:"Welcome",band4t:"You have arrived at V Hostel.",band4s:"Reception is waiting for you. The rest of the journey starts here.",scrollHint:"Keep scrolling",
+ locEyebrow:"Location",locTitle:"Close to everything that matters.",locSub:"Rua da Silveira 10, 4800-174 Guimarães. From the castle to the stadium, the city is walkable from our door.",
+ locDirections:"Get directions",dist1:"D. Afonso Henriques Stadium",dist3:"Church of Nossa Senhora da Oliveira",dist5:"Church of Consolação e Santos Passos",
+ prac1:"Check-in",prac2:"Buffet breakfast",prac3t:"June – October",prac3:"Outdoor pool season",
+ bookEyebrow:"Book direct",bookTitle:"Book your stay in Guimarães.",
+ bookSub:"Pick your dates and send the request by WhatsApp — we reply with availability and price, no middlemen.",
+ formIn:"Check-in",formOut:"Check-out",formGuests:"Guests",formRoom:"Room type",optAny:"No preference",
+ formBtn:"Ask availability on WhatsApp",formFine:"No commitment — we only confirm after your reply.",
+ contactPhone:"Phone / WhatsApp",contactAddr:"Address",footTag:"Shared and private rooms, pool and breakfast in the heart of Guimarães.",
+ waMsg:function(d){return "Hello, V Hostel! I would like to check availability:\n• Check-in: "+d.in+"\n• Check-out: "+d.out+"\n• Guests: "+d.guests+"\n• Room: "+d.room+"\nThank you!";}
+},
+fr:{htmlLang:"fr",locale:"fr-FR",
+ title:"V Hostel Guimarães — Chambres partagées et privées au cœur de la ville",
+ desc:"V Hostel Guimarães : chambres partagées et privées, piscine saisonnière et petit-déjeuner au 10 Rua da Silveira, à 1,2 km du Largo do Toural. Réservez en direct.",
+ navRooms:"Chambres",navAmen:"Équipements",navGallery:"Galerie",navLoc:"Emplacement",navContact:"Contact",ctaBook:"Réserver",
+ heroEyebrow:"V Hostel · Guimarães, Portugal",heroTitle:"Votre maison dans <em>le berceau du Portugal</em>.",
+ heroSub:"Chambres partagées et privées, piscine et petit-déjeuner à quelques minutes du centre historique de Guimarães — pour routards, couples et familles.",
+ heroSecondary:"Voir les chambres",metaStadium:"Stade D. Afonso Henriques",metaTouralKm:"1,2 km",metaToural:"Largo do Toural · centre historique",
+ strip1t:"Partagée ou privée",strip1s:"Des chambres pour toutes les façons de voyager",strip2t:"Piscine extérieure",strip2s:"Ouverte en saison, de juin à octobre",
+ strip3t:"Petit-déjeuner",strip3s:"Buffet quotidien, de 8h30 à 11h00",strip4s:"Internet gratuit dans toute la maison",
+ aboutEyebrow:"La maison",aboutLead:"Une auberge avec une âme de maison : <em>confortable, détendue</em> et faite pour échanger des histoires.",
+ aboutP1:"Au <b>10, Rua da Silveira</b>, le V Hostel accueille des voyageurs de nombreux pays venus découvrir la ville historique ou simplement passer la nuit dans la région du Minho.",
+ aboutP2:"Entre chambres partagées et privées, il y a de la place pour les routards en solo, les couples en escapade et les familles entières — avec la piscine, le bar et les espaces communs qui réunissent tout le monde en fin de journée.",
+ fact1t:"Ambiance familiale",fact1s:"Un accueil chaleureux et un soutien pendant le séjour",fact2t:"Échange culturel",fact2s:"Des voyageurs de différents pays sous le même toit",
+ fact3t:"Guimarães à votre porte",fact3s:"Centre historique, stade et commerces à quelques minutes",
+ roomsEyebrow:"Chambres",roomsTitle:"Dormez comme vous voyagez.",roomsSub:"De l'ambiance d'une chambre partagée au calme d'une chambre privée, chaque option inclut la climatisation, le Wi-Fi gratuit et le ménage quotidien.",
+ room1t:"Chambre partagée",room1s:"Pour les routards et voyageurs solo qui veulent rencontrer du monde sans renoncer au confort.",
+ room2t:"Chambre double privée",room2s:"L'intimité pour les couples et pour ceux qui préfèrent fermer la porte et se reposer, avec toute la maison à disposition.",
+ room3t:"Chambre familiale",room3s:"De l'espace pour toute la famille pour explorer Guimarães ensemble — et revenir piquer une tête dans la piscine.",
+ featSharedBath:"Salle de bain partagée",featAC:"Climatisation et chauffage",featWifi:"Wi-Fi gratuit",featNoSmoke:"Chambres non-fumeurs",
+ featPrivate:"Chambre privée",featClean:"Ménage quotidien",featBreakfast:"Petit-déjeuner buffet",featFamily:"Idéale pour les familles",
+ featPool:"Accès à la piscine saisonnière",featLuggage:"Consigne à bagages",roomsAsk:"Vérifier la disponibilité",
+ roomsNote:"Prix et disponibilité sur demande directe — sans intermédiaires. Donnez-nous vos dates, on s'occupe du reste.",
+ amenEyebrow:"Équipements",amenTitle:"Tout ce que le séjour demande.",
+ amen1t:"Piscine extérieure",amen1s:"Saisonnière, de juin à octobre",amen2t:"Petit-déjeuner",amen2s:"Buffet quotidien, 8h30–11h00",amen3s:"Gratuit dans toute la maison",
+ amen4t:"Climatisation",amen4s:"Et chauffage, toute l'année",amen5t:"Réception",amen5s:"Accueil chaleureux et conseils locaux",
+ amen6t:"Bagages",amen6s:"Consigne pour les hôtes",amen7s:"Pour finir la journée sans sortir",amen8t:"Parking",amen8s:"Pour ceux qui arrivent en voiture",
+ galEyebrow:"Galerie",galTitle:"Dehors, dedans.",galSub:"La façade sur la Rua da Silveira et la porte qui accueille les arrivées à Guimarães.",gal1t:"La façade",gal1s:"10, Rua da Silveira — la maison vue de la rue",gal2t:"L'entrée",gal2s:"Les marches de granit et la porte en bois",amenSalaT:"Salon commun",amenSalaS:"Le coin #Welcome pour discuter et se détendre",amenCozT:"Cuisine partagée",amenCozS:"Pour préparer vos repas",coordsLabel:"Guimarães, Minho",band1e:"L'arrivée",band1t:"Guimarães vue d'en haut.",band1s:"Le berceau du Portugal, entre le vert du Minho et des siècles d'histoire.",
+ band2t:"À quelques minutes du centre historique.",band2s:"Le Largo do Toural est à 1,2 km et le stade D. Afonso Henriques à seulement 0,6 km.",
+ band3e:"C'est ici",band3t:"Descendez jusqu'à notre porte.",band3s:"Une maison avec piscine et jardin, cachée parmi les arbres de la Rua da Silveira.",
+ band4e:"Bienvenue",band4t:"Vous êtes arrivé au V Hostel.",band4s:"La réception vous attend. Le reste du voyage commence ici.",scrollHint:"Continuez à descendre",
+ locEyebrow:"Emplacement",locTitle:"Près de tout ce qui compte.",locSub:"Rua da Silveira 10, 4800-174 Guimarães. Du château au stade, la ville se parcourt à pied depuis notre porte.",
+ locDirections:"Itinéraire",dist1:"Stade D. Afonso Henriques",dist3:"Église de Nossa Senhora da Oliveira",dist5:"Église da Consolação e Santos Passos",
+ prac1:"Arrivée",prac2:"Petit-déjeuner buffet",prac3t:"Juin – octobre",prac3:"Saison de la piscine extérieure",
+ bookEyebrow:"Réservation directe",bookTitle:"Réservez votre séjour à Guimarães.",
+ bookSub:"Choisissez vos dates et envoyez la demande par WhatsApp — nous répondons avec la disponibilité et le prix, sans intermédiaires.",
+ formIn:"Arrivée",formOut:"Départ",formGuests:"Voyageurs",formRoom:"Type de chambre",optAny:"Sans préférence",
+ formBtn:"Demander la disponibilité sur WhatsApp",formFine:"Sans engagement — nous ne confirmons qu'après votre réponse.",
+ contactPhone:"Téléphone / WhatsApp",contactAddr:"Adresse",footTag:"Chambres partagées et privées, piscine et petit-déjeuner au cœur de Guimarães.",
+ waMsg:function(d){return "Bonjour, V Hostel ! Je souhaite vérifier la disponibilité :\n• Arrivée : "+d.in+"\n• Départ : "+d.out+"\n• Voyageurs : "+d.guests+"\n• Chambre : "+d.room+"\nMerci !";}
+},
+de:{htmlLang:"de",locale:"de-DE",
+ title:"V Hostel Guimarães — Gemeinschafts- und Privatzimmer im Herzen der Stadt",
+ desc:"V Hostel Guimarães: Gemeinschafts- und Privatzimmer, Saisonpool und Frühstück in der Rua da Silveira 10, 1,2 km vom Largo do Toural. Direkt buchen.",
+ navRooms:"Zimmer",navAmen:"Ausstattung",navGallery:"Galerie",navLoc:"Lage",navContact:"Kontakt",ctaBook:"Buchen",
+ heroEyebrow:"V Hostel · Guimarães, Portugal",heroTitle:"Ihr Zuhause in der <em>Wiege Portugals</em>.",
+ heroSub:"Gemeinschafts- und Privatzimmer, Pool und Frühstück wenige Minuten von der Altstadt von Guimarães — für Backpacker, Paare und Familien.",
+ heroSecondary:"Zimmer ansehen",metaStadium:"Stadion D. Afonso Henriques",metaTouralKm:"1,2 km",metaToural:"Largo do Toural · Altstadt",
+ strip1t:"Gemeinschaft oder privat",strip1s:"Zimmer für jede Art zu reisen",strip2t:"Außenpool",strip2s:"In der Saison geöffnet, Juni bis Oktober",
+ strip3t:"Frühstück",strip3s:"Tägliches Buffet, 8:30 bis 11:00 Uhr",strip4s:"Kostenloses Internet im ganzen Haus",
+ aboutEyebrow:"Das Haus",aboutLead:"Ein Hostel mit der Seele eines Zuhauses: <em>komfortabel, entspannt</em> und gemacht, um Geschichten auszutauschen.",
+ aboutP1:"In der <b>Rua da Silveira 10</b> empfängt das V Hostel Reisende aus vielen Ländern, die die historische Stadt entdecken oder einfach in der Region Minho übernachten möchten.",
+ aboutP2:"Zwischen Gemeinschafts- und Privatzimmern gibt es Platz für Solo-Backpacker, Paare auf Kurzurlaub und ganze Familien — mit Pool, Bar und Gemeinschaftsräumen, die am Ende des Tages alle zusammenbringen.",
+ fact1t:"Familiäre Atmosphäre",fact1s:"Herzlicher Empfang und Betreuung während des Aufenthalts",fact2t:"Kultureller Austausch",fact2s:"Reisende aus verschiedenen Ländern unter einem Dach",
+ fact3t:"Guimarães vor der Tür",fact3s:"Altstadt, Stadion und Geschäfte in wenigen Minuten",
+ roomsEyebrow:"Zimmer",roomsTitle:"Schlafen, wie Sie reisen.",roomsSub:"Vom Leben im Gemeinschaftszimmer bis zur Ruhe im Privatzimmer: Jede Option umfasst Klimaanlage, kostenloses WLAN und tägliche Reinigung.",
+ room1t:"Gemeinschaftszimmer",room1s:"Für Backpacker und Alleinreisende, die neue Leute kennenlernen möchten, ohne auf Komfort zu verzichten.",
+ room2t:"Privates Doppelzimmer",room2s:"Privatsphäre für Paare und alle, die lieber die Tür schließen und sich ausruhen — das ganze Haus steht zur Verfügung.",
+ room3t:"Familienzimmer",room3s:"Platz für die ganze Familie, um Guimarães gemeinsam zu erkunden — und danach in den Pool zu springen.",
+ featSharedBath:"Gemeinschaftsbad",featAC:"Klimaanlage und Heizung",featWifi:"Kostenloses WLAN",featNoSmoke:"Nichtraucherzimmer",
+ featPrivate:"Privatzimmer",featClean:"Tägliche Reinigung",featBreakfast:"Frühstücksbuffet",featFamily:"Ideal für Familien",
+ featPool:"Zugang zum Saisonpool",featLuggage:"Gepäckaufbewahrung",roomsAsk:"Verfügbarkeit prüfen",
+ roomsNote:"Preise und Verfügbarkeit auf direkte Anfrage — ohne Zwischenhändler. Nennen Sie uns Ihre Daten, wir kümmern uns um den Rest.",
+ amenEyebrow:"Ausstattung",amenTitle:"Alles, was der Aufenthalt braucht.",
+ amen1t:"Außenpool",amen1s:"Saisonal, Juni bis Oktober",amen2t:"Frühstück",amen2s:"Tägliches Buffet, 8:30–11:00 Uhr",amen3s:"Kostenlos im ganzen Haus",
+ amen4t:"Klimaanlage",amen4s:"Und Heizung, das ganze Jahr",amen5t:"Rezeption",amen5s:"Herzlicher Empfang und Tipps zur Stadt",
+ amen6t:"Gepäck",amen6s:"Aufbewahrung für Gäste",amen7s:"Um den Tag ausklingen zu lassen",amen8t:"Parkplatz",amen8s:"Für Gäste, die mit dem Auto anreisen",
+ galEyebrow:"Galerie",galTitle:"Draußen, drinnen.",galSub:"Die Fassade in der Rua da Silveira und die Tür, die Ankommende in Guimarães empfängt.",gal1t:"Die Fassade",gal1s:"Rua da Silveira 10 — das Haus von der Straße",gal2t:"Der Eingang",gal2s:"Granitstufen und die Holztür",amenSalaT:"Gemeinschaftsraum",amenSalaS:"Die #Welcome-Ecke zum Plaudern und Entspannen",amenCozT:"Gemeinschaftsküche",amenCozS:"Zum Zubereiten eigener Mahlzeiten",coordsLabel:"Guimarães, Minho",band1e:"Die Ankunft",band1t:"Guimarães von oben.",band1s:"Die Wiege Portugals, zwischen dem Grün des Minho und Jahrhunderten Geschichte.",
+ band2t:"Minuten von der Altstadt.",band2s:"Der Largo do Toural ist 1,2 km entfernt, das Stadion D. Afonso Henriques nur 0,6 km.",
+ band3e:"Hier ist es",band3t:"Kommen Sie herunter zu unserer Tür.",band3s:"Ein Haus mit Pool und Garten, versteckt zwischen den Bäumen der Rua da Silveira.",
+ band4e:"Willkommen",band4t:"Sie sind im V Hostel angekommen.",band4s:"Die Rezeption wartet auf Sie. Der Rest der Reise beginnt hier.",scrollHint:"Weiter scrollen",
+ locEyebrow:"Lage",locTitle:"Nah an allem, was zählt.",locSub:"Rua da Silveira 10, 4800-174 Guimarães. Von der Burg bis zum Stadion ist die Stadt von unserer Tür aus zu Fuß erreichbar.",
+ locDirections:"Route anzeigen",dist1:"Stadion D. Afonso Henriques",dist3:"Kirche Nossa Senhora da Oliveira",dist5:"Kirche Consolação e Santos Passos",
+ prac1:"Check-in",prac2:"Frühstücksbuffet",prac3t:"Juni – Oktober",prac3:"Saison des Außenpools",
+ bookEyebrow:"Direkt buchen",bookTitle:"Buchen Sie Ihren Aufenthalt in Guimarães.",
+ bookSub:"Wählen Sie Ihre Daten und senden Sie die Anfrage per WhatsApp — wir antworten mit Verfügbarkeit und Preis, ohne Zwischenhändler.",
+ formIn:"Anreise",formOut:"Abreise",formGuests:"Gäste",formRoom:"Zimmertyp",optAny:"Keine Präferenz",
+ formBtn:"Verfügbarkeit per WhatsApp anfragen",formFine:"Unverbindlich — wir bestätigen erst nach Ihrer Antwort.",
+ contactPhone:"Telefon / WhatsApp",contactAddr:"Adresse",footTag:"Gemeinschafts- und Privatzimmer, Pool und Frühstück im Herzen von Guimarães.",
+ waMsg:function(d){return "Hallo, V Hostel! Ich möchte die Verfügbarkeit prüfen:\n• Anreise: "+d.in+"\n• Abreise: "+d.out+"\n• Gäste: "+d.guests+"\n• Zimmer: "+d.room+"\nVielen Dank!";}
+},
+es:{htmlLang:"es",locale:"es-ES",
+ title:"V Hostel Guimarães — Habitaciones compartidas y privadas en el corazón de la ciudad",
+ desc:"V Hostel Guimarães: habitaciones compartidas y privadas, piscina de temporada y desayuno en Rua da Silveira 10, a 1,2 km del Largo do Toural. Reserve directo.",
+ navRooms:"Habitaciones",navAmen:"Servicios",navGallery:"Galería",navLoc:"Ubicación",navContact:"Contacto",ctaBook:"Reservar",
+ heroEyebrow:"V Hostel · Guimarães, Portugal",heroTitle:"Su casa en la <em>cuna de Portugal</em>.",
+ heroSub:"Habitaciones compartidas y privadas, piscina y desayuno a pocos minutos del centro histórico de Guimarães — para mochileros, parejas y familias.",
+ heroSecondary:"Ver habitaciones",metaStadium:"Estadio D. Afonso Henriques",metaTouralKm:"1,2 km",metaToural:"Largo do Toural · centro histórico",
+ strip1t:"Compartida o privada",strip1s:"Habitaciones para cada forma de viajar",strip2t:"Piscina exterior",strip2s:"Abierta en temporada, de junio a octubre",
+ strip3t:"Desayuno",strip3s:"Bufé diario, de 8:30 a 11:00",strip4s:"Internet gratuito en toda la casa",
+ aboutEyebrow:"La casa",aboutLead:"Un hostel con alma de casa: <em>cómodo, relajado</em> y hecho para intercambiar historias.",
+ aboutP1:"En <b>Rua da Silveira 10</b>, el V Hostel recibe a viajeros de muchos países que vienen a conocer la ciudad histórica o simplemente a pasar la noche en la región del Miño.",
+ aboutP2:"Entre habitaciones compartidas y privadas, hay espacio para mochileros en solitario, parejas de escapada y familias enteras — con la piscina, el bar y las zonas comunes reuniendo a todos al final del día.",
+ fact1t:"Ambiente familiar",fact1s:"Recepción acogedora y apoyo durante la estancia",fact2t:"Intercambio cultural",fact2s:"Viajeros de diferentes países bajo el mismo techo",
+ fact3t:"Guimarães a su puerta",fact3s:"Centro histórico, estadio y comercio a minutos",
+ roomsEyebrow:"Habitaciones",roomsTitle:"Duerma como viaja.",roomsSub:"Del ambiente de la habitación compartida al descanso de la privada, todas las opciones incluyen aire acondicionado, Wi-Fi gratuito y limpieza diaria.",
+ room1t:"Habitación compartida",room1s:"Para mochileros y viajeros en solitario que quieren conocer gente nueva sin renunciar a la comodidad.",
+ room2t:"Habitación doble privada",room2s:"Privacidad para parejas y para quien prefiere cerrar la puerta y descansar, con toda la casa a su disposición.",
+ room3t:"Habitación familiar",room3s:"Espacio para que toda la familia explore Guimarães junta — y vuelva a darse un baño en la piscina.",
+ featSharedBath:"Baño compartido",featAC:"Aire acondicionado y calefacción",featWifi:"Wi-Fi gratuito",featNoSmoke:"Habitaciones para no fumadores",
+ featPrivate:"Habitación privada",featClean:"Limpieza diaria",featBreakfast:"Desayuno bufé",featFamily:"Ideal para familias",
+ featPool:"Acceso a la piscina de temporada",featLuggage:"Consigna de equipaje",roomsAsk:"Consultar disponibilidad",
+ roomsNote:"Precios y disponibilidad bajo consulta directa — sin intermediarios. Díganos las fechas y nos encargamos del resto.",
+ amenEyebrow:"Servicios",amenTitle:"Todo lo que la estancia pide.",
+ amen1t:"Piscina exterior",amen1s:"De temporada, de junio a octubre",amen2t:"Desayuno",amen2s:"Bufé diario, 8:30–11:00",amen3s:"Gratuito en toda la casa",
+ amen4t:"Aire acondicionado",amen4s:"Y calefacción, todo el año",amen5t:"Recepción",amen5s:"Acogida y consejos de la ciudad",
+ amen6t:"Equipaje",amen6s:"Consigna para huéspedes",amen7s:"Para terminar el día sin salir",amen8t:"Aparcamiento",amen8s:"Para quien llega en coche",
+ galEyebrow:"Galería",galTitle:"Por fuera, por dentro.",galSub:"La fachada en Rua da Silveira y la puerta que recibe a quienes llegan a Guimarães.",gal1t:"La fachada",gal1s:"Rua da Silveira 10 — la casa vista desde la calle",gal2t:"La entrada",gal2s:"Los escalones de granito y la puerta de madera",amenSalaT:"Sala común",amenSalaS:"El rincón #Welcome para conversar y descansar",amenCozT:"Cocina compartida",amenCozS:"Para preparar sus comidas",coordsLabel:"Guimarães, Miño",band1e:"La llegada",band1t:"Guimarães desde arriba.",band1s:"La cuna de Portugal, entre el verde del Miño y siglos de historia.",
+ band2t:"A minutos del centro histórico.",band2s:"El Largo do Toural está a 1,2 km y el Estadio D. Afonso Henriques a solo 0,6 km.",
+ band3e:"Es aquí",band3t:"Baje hasta nuestra puerta.",band3s:"Una casa con piscina y jardín, escondida entre los árboles de Rua da Silveira.",
+ band4e:"Bienvenido",band4t:"Ha llegado al V Hostel.",band4s:"La recepción le espera. El resto del viaje empieza aquí.",scrollHint:"Siga bajando",
+ locEyebrow:"Ubicación",locTitle:"Cerca de todo lo que importa.",locSub:"Rua da Silveira 10, 4800-174 Guimarães. Del castillo al estadio, la ciudad se recorre a pie desde nuestra puerta.",
+ locDirections:"Cómo llegar",dist1:"Estadio D. Afonso Henriques",dist3:"Iglesia de Nossa Senhora da Oliveira",dist5:"Iglesia da Consolação e Santos Passos",
+ prac1:"Check-in",prac2:"Desayuno bufé",prac3t:"Junio – octubre",prac3:"Temporada de la piscina exterior",
+ bookEyebrow:"Reserva directa",bookTitle:"Reserve su estancia en Guimarães.",
+ bookSub:"Elija las fechas y envíe la solicitud por WhatsApp — respondemos con disponibilidad y precio, sin intermediarios.",
+ formIn:"Llegada",formOut:"Salida",formGuests:"Huéspedes",formRoom:"Tipo de habitación",optAny:"Sin preferencia",
+ formBtn:"Pedir disponibilidad por WhatsApp",formFine:"Sin compromiso — solo confirmamos después de su respuesta.",
+ contactPhone:"Teléfono / WhatsApp",contactAddr:"Dirección",footTag:"Habitaciones compartidas y privadas, piscina y desayuno en el corazón de Guimarães.",
+ waMsg:function(d){return "¡Hola, V Hostel! Quisiera consultar disponibilidad:\n• Llegada: "+d.in+"\n• Salida: "+d.out+"\n• Huéspedes: "+d.guests+"\n• Habitación: "+d.room+"\n¡Gracias!";}
+}
+};
+var current = "pt";
+function applyLang(lang){
+  if(!I18N[lang]) lang = "pt";
+  current = lang;
+  var d = I18N[lang];
+  document.documentElement.lang = d.htmlLang;
+  document.title = d.title;
+  var meta = document.querySelector('meta[name="description"]');
+  if(meta) meta.setAttribute("content", d.desc);
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k = el.getAttribute("data-i18n");
+    if(d[k]) el.textContent = d[k];
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){
+    var k = el.getAttribute("data-i18n-html");
+    if(d[k]) el.innerHTML = d[k];
+  });
+  document.querySelectorAll("[data-lang]").forEach(function(b){
+    b.setAttribute("aria-pressed", b.getAttribute("data-lang")===lang ? "true" : "false");
+  });
+  var nf = new Intl.NumberFormat(d.locale, {minimumFractionDigits:1, maximumFractionDigits:1});
+  document.querySelectorAll("[data-km]").forEach(function(el){
+    el.textContent = nf.format(parseFloat(el.getAttribute("data-km"))) + " km";
+  });
+  var cur = document.getElementById("langCurrent");
+  if(cur) cur.textContent = lang.toUpperCase();
+  try{ localStorage.setItem("vhostel-lang", lang); }catch(e){}
+}
+document.querySelectorAll("[data-lang]").forEach(function(b){
+  b.addEventListener("click", function(){
+    applyLang(b.getAttribute("data-lang"));
+    closePop();
+  });
+});
+var langBtn = document.getElementById("langBtn");
+var langPop = document.getElementById("langPop");
+function closePop(){
+  if(langPop) langPop.classList.remove("open");
+  if(langBtn) langBtn.setAttribute("aria-expanded","false");
+}
+if(langBtn && langPop){
+  langBtn.addEventListener("click", function(ev){
+    ev.stopPropagation();
+    var open = langPop.classList.toggle("open");
+    langBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  document.addEventListener("click", function(ev){
+    if(!langPop.contains(ev.target)) closePop();
+  });
+  document.addEventListener("keydown", function(ev){
+    if(ev.key === "Escape") closePop();
+  });
+}
+var saved = null;
+try{ saved = localStorage.getItem("vhostel-lang"); }catch(e){}
+applyLang(saved && I18N[saved] ? saved : "pt");
+
+/* header state */
+var header = document.getElementById("header");
+function onScrollHeader(){
+  var y = window.scrollY || 0;
+  header.classList.toggle("solid", y > 40);
+  var arr = document.getElementById("arrival");
+  var onFilm = false;
+  if(arr){ var r = arr.getBoundingClientRect(); onFilm = r.top < 72 && r.bottom > 180; }
+  header.classList.toggle("on-film", onFilm);
+}
+window.addEventListener("scroll", onScrollHeader, {passive:true});
+onScrollHeader();
+
+/* reveal */
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!reduced && "IntersectionObserver" in window){
+  document.documentElement.classList.add("js");
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, {threshold:.05, rootMargin:"0px 0px 12% 0px"});
+  document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  setTimeout(function(){
+    document.querySelectorAll(".reveal").forEach(function(el){
+      var r = el.getBoundingClientRect();
+      if(r.top < window.innerHeight * 1.2) el.classList.add("in");
+    });
+  }, 1600);
+}
+
+/* room shortcuts preselect the form */
+document.querySelectorAll("[data-room]").forEach(function(a){
+  a.addEventListener("click", function(){
+    var sel = document.getElementById("roomType");
+    if(sel) sel.value = a.getAttribute("data-room");
+  });
+});
+
+/* booking form -> WhatsApp */
+var form = document.getElementById("bookForm");
+var checkin = document.getElementById("checkin");
+var checkout = document.getElementById("checkout");
+function iso(d){ return d.toISOString().slice(0,10); }
+var today = new Date(); var tomorrow = new Date(Date.now() + 864e5); var plus2 = new Date(Date.now() + 2*864e5);
+if(checkin){ checkin.min = iso(today); checkin.value = iso(tomorrow); }
+if(checkout){ checkout.min = iso(tomorrow); checkout.value = iso(plus2); }
+if(checkin && checkout){
+  checkin.addEventListener("change", function(){
+    var d = new Date(checkin.value + "T12:00:00");
+    if(isNaN(d)) return;
+    var next = new Date(d.getTime() + 864e5);
+    checkout.min = iso(next);
+    if(checkout.value <= checkin.value) checkout.value = iso(next);
+  });
+}
+if(form){
+  form.addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var d = I18N[current];
+    var fmt = new Intl.DateTimeFormat(d.locale, {day:"numeric", month:"long", year:"numeric"});
+    var roomSel = document.getElementById("roomType");
+    var roomLabel = roomSel.options[roomSel.selectedIndex].textContent;
+    var msg = d.waMsg({
+      in: fmt.format(new Date(checkin.value + "T12:00:00")),
+      out: fmt.format(new Date(checkout.value + "T12:00:00")),
+      guests: document.getElementById("guests").value,
+      room: roomLabel
+    });
+    window.open("https://wa.me/351932250076?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  });
+}
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* ---------- arrival: cinematic dive, aerial -> roof -> hall ---------- */
+var arrival = document.getElementById("arrival");
+var aerial = document.getElementById("arrivalAerial");
+var aerialBlur = document.getElementById("arrivalAerialBlur");
+var hall = document.getElementById("arrivalHall");
+var hallWrap = document.getElementById("arrivalHallWrap");
+var bar = document.getElementById("arrivalBar");
+var ghost = document.getElementById("arrivalGhost");
+var vignette = document.getElementById("arrivalVignette");
+var rays = document.getElementById("arrivalRays");
+var flash = document.getElementById("arrivalFlash");
+var reticle = document.getElementById("arrivalReticle");
+var coords = document.getElementById("arrivalCoords");
+var altEl = document.getElementById("arrivalAlt");
+var hint = document.getElementById("arrivalHint");
+var lbTop = document.getElementById("letterboxTop");
+var lbBottom = document.getElementById("letterboxBottom");
+var bands = Array.prototype.slice.call(document.querySelectorAll(".band"));
+var PIN = {x:.461, y:.462}; /* pin position inside the aerial photo */
+var pinPx = {x:0,y:0}, centerPx = {x:0,y:0}, viewW = 0, viewH = 0, lastAlt = -1;
+function layoutArrival(){
+  if(!arrival || !aerial) return;
+  viewW = arrival.clientWidth; viewH = window.innerHeight;
+  var iw = 1167, ih = 864;
+  var scale = Math.max(viewW/iw, viewH/ih);
+  var dw = iw*scale, dh = ih*scale;
+  var ox = (viewW-dw)/2, oy = (viewH-dh)/2;
+  pinPx = {x: ox + PIN.x*dw, y: oy + PIN.y*dh};
+  centerPx = {x: viewW/2, y: viewH*.46};
+  var origin = pinPx.x + "px " + pinPx.y + "px";
+  aerial.style.transformOrigin = origin;
+  if(aerialBlur) aerialBlur.style.transformOrigin = origin;
+  arrival.style.setProperty("--pin-x", (pinPx.x/viewW*100) + "%");
+  arrival.style.setProperty("--pin-y", (pinPx.y/viewH*100) + "%");
+}
+function clamp01(v){ return Math.max(0, Math.min(1, v)); }
+function lerp(a,b,t){ return a + (b-a)*t; }
+function smooth(a,b,v){ var t = clamp01((v-a)/(b-a)); return t*t*(3-2*t); }
+function easeOut(t){ return 1 - Math.pow(1-t, 3); }
+/* bands fly in from below, then past the camera */
+var bandRanges = [[-0.06,.20],[.20,.46],[.46,.68],[.83,1.06]];
+function renderArrival(p, vel){
+  var mobile = window.innerWidth < 640;
+  var velBoost = clamp01(vel * 7);
+
+  /* --- the dive: exponential zoom into the pin, accelerating --- */
+  var diveT = clamp01(p / .74);
+  var maxScale = mobile ? 8 : 10;
+  var s = 1.06 * Math.exp(Math.log(maxScale/1.06) * Math.pow(diveT, 1.65));
+  var centerT = smooth(.04,.62,p);
+  var rot = -2.9 * smooth(.14,.70,p);
+  /* a breath of camera shake as we punch through the roof */
+  var shake = smooth(.60,.74,p) * (1 - smooth(.74,.85,p)) * 2.6;
+  var tx = (centerPx.x - pinPx.x) * centerT + Math.sin(p*230) * shake;
+  var ty = (centerPx.y - pinPx.y) * centerT + Math.cos(p*197) * shake;
+  var flashT = smooth(.66,.75,p) * (1 - smooth(.75,.865,p));
+  aerial.style.transform = "translate(" + tx + "px," + ty + "px) rotate(" + rot + "deg) scale(" + s + ")";
+  aerial.style.opacity = 1 - smooth(.76,.86,p);
+  aerial.style.filter = "saturate(" + (1 + .38*smooth(.1,.7,p)) + ") contrast(" + (1 + .13*smooth(.1,.7,p)) +
+    ") brightness(" + (1 + .22*flashT) + ") blur(" + (smooth(.58,.74,p)*3 + velBoost*1.6) + "px)";
+
+  /* --- motion blur on the edges only: centre stays locked on the pin --- */
+  if(aerialBlur){
+    var blurT = smooth(.26,.58,p) * (1 - smooth(.72,.84,p));
+    aerialBlur.style.opacity = Math.min(.92, blurT*.85 + velBoost*.45*blurT);
+    aerialBlur.style.transform = "translate(" + tx + "px," + ty + "px) rotate(" + (rot - .7*smooth(.3,.7,p)) + "deg) scale(" + (s*1.045) + ")";
+  }
+
+  /* --- atmosphere: vignette closes in, light gathers, then the flash --- */
+  if(vignette) vignette.style.opacity = (.3 + .7*smooth(.15,.65,p)) * (1 - .45*smooth(.80,1,p));
+  if(rays){
+    rays.style.opacity = smooth(.45,.72,p) * (1 - smooth(.76,.90,p)) * .8;
+    rays.style.transform = "rotate(" + (p*55) + "deg) scale(" + (1 + .35*smooth(.45,.78,p)) + ")";
+  }
+  if(flash){
+    flash.style.opacity = flashT * .9;
+    flash.style.transform = "scale(" + (.68 + flashT*.75) + ")";
+  }
+  var lb = smooth(.12,.40,p) * (1 - smooth(.82,.97,p)) * viewH * (mobile ? .055 : .08);
+  if(lbTop) lbTop.style.height = lb + "px";
+  if(lbBottom) lbBottom.style.height = lb + "px";
+
+  /* --- through the roof: the hall opens from the centre, growing --- */
+  var portalT = smooth(.70,.88,p);
+  var radius = easeOut(portalT) * 76;
+  if(hallWrap){
+    var clip = "circle(" + radius + "% at 50% 46%)";
+    hallWrap.style.clipPath = clip;
+    hallWrap.style.webkitClipPath = clip;
+  }
+  var hallScale = lerp(.72, 1.04, easeOut(portalT)) - .04*smooth(.88,1,p);
+  hall.style.opacity = smooth(.695,.73,p);
+  hall.style.transform = "translateY(" + lerp(30,0,easeOut(portalT)) + "px) scale(" + hallScale + ")";
+  hall.style.filter = "blur(" + ((1-easeOut(portalT))*9) + "px) saturate(" + lerp(.85,1.05,portalT) + ")";
+
+  /* --- parallax layers --- */
+  if(ghost){
+    ghost.style.opacity = smooth(.02,.18,p) * (1 - smooth(.40,.62,p)) * .55;
+    ghost.style.transform = "translate(-50%,-50%) translateX(" + ((.5-p)*140) + "px) scale(" + (1 + p*.95) + ")";
+    ghost.style.filter = "blur(" + (p*7) + "px)";
+  }
+  if(coords) coords.style.transform = "translateY(" + (-p*34) + "px)";
+  if(reticle){
+    var rScale = lerp(1.55,.55,smooth(0,.66,p));
+    reticle.style.opacity = .92 * (1 - smooth(.58,.72,p));
+    reticle.style.transform = "translate(" + (pinPx.x+tx) + "px," + (pinPx.y+ty) + "px) rotate(" + (p*95) + "deg) scale(" + rScale + ")";
+  }
+  if(altEl){
+    var alt = Math.round(520 * Math.pow(1 - clamp01(p/.78), 1.6));
+    if(alt !== lastAlt){ lastAlt = alt; altEl.textContent = "ALT " + alt + " M"; }
+  }
+  if(hint) hint.style.opacity = 1 - smooth(.72,.88,p);
+  if(bar) bar.style.width = (p*100) + "%";
+
+  bands.forEach(function(band, i){
+    var start = bandRanges[i][0], end = bandRanges[i][1];
+    var inT = smooth(start, start+.055, p);
+    var outT = smooth(end-.055, end, p);
+    band.style.opacity = inT * (1-outT);
+    band.style.transform = "translateY(" + ((1-inT)*64 - outT*96) + "px) scale(" + (.955 + .045*inT + .06*outT) + ")";
+    band.style.filter = "blur(" + ((1-inT)*10 + outT*9) + "px)";
+    band.classList.toggle("active", inT > .7 && outT < .3);
+  });
+}
+if(arrival && !reduced){
+  layoutArrival();
+  var target = 0, currentP = 0, rafId = null, vel = 0;
+  function computeTarget(){
+    var rect = arrival.getBoundingClientRect();
+    var total = arrival.offsetHeight - window.innerHeight;
+    target = clamp01(-rect.top / Math.max(total,1));
+  }
+  function loop(){
+    computeTarget();
+    var delta = target - currentP;
+    vel = vel*.78 + Math.abs(delta)*.22;
+    currentP += delta * .085;
+    if(Math.abs(target-currentP) < .0004) currentP = target;
+    renderArrival(currentP, vel);
+    var rect = arrival.getBoundingClientRect();
+    if(rect.bottom > -200 && rect.top < window.innerHeight + 200){
+      rafId = requestAnimationFrame(loop);
+    } else {
+      rafId = null;
+    }
+  }
+  function kick(){ if(rafId === null) rafId = requestAnimationFrame(loop); }
+  window.addEventListener("scroll", kick, {passive:true});
+  window.addEventListener("resize", function(){ layoutArrival(); kick(); });
+  if(aerial.complete) layoutArrival();
+  aerial.addEventListener("load", layoutArrival);
+  computeTarget(); currentP = target; renderArrival(currentP, 0); kick();
+}
+})();
+</script>
+</body>
+</html>
