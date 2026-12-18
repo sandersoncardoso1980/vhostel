@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- PLACEHOLDER: substituir o loc pelo domínio final absoluto após o deploy -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url>
+    <loc>https://vhostel-two.vercel.app/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
 </urlset>
